@@ -1,4 +1,4 @@
-# Welcome to the Tera Programming Language Wiki, nya! 🐱
+# Welcome to the Tera Programming Language Wiki!
 
 **Tera** is a modern programming language designed with JavaScript-like ergonomics and expressive, type-driven syntax choices. Its core feature is type-first directional assignment using the arrow operator (`=>`), supporting both concise single-line expressions and traditional block constructs.
 
@@ -32,7 +32,7 @@ fn process(num: int) => int {
 }
 ```
 
-## Language Features at a Glance, Nya!
+## Language Features at a Glance!
 
 * **Primitives & Arrays:** Explicit typing for integers, strings, booleans, floats, and typed collections (`arr[int]`, `arr[string]`) with automatic type inference upon indexing[cite: 1].  
 * **Dual Syntax Control Flow:** Offers clean inline arrow syntax (`if: condition => action`) alongside traditional block syntax for `if/else` conditions and `while` loops[cite: 1].  
