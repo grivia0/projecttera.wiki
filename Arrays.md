@@ -17,7 +17,7 @@ let names: ["Tera", "Cat"] => arr[string];
 ```
 
 ## 2. Indexing & Type Inference
-Because an array like nums is explicitly typed as arr[int], Tera automatically infers the extracted value type when you access an element, meaning you don't need to write an explicit static annotation unless you want to[cite: 1]:
+Because an array like nums is explicitly typed as arr[int], Tera automatically infers the extracted value type when you access an element, meaning you don't need to write an explicit static annotation unless you want to:
 
 ```javascript
 // Type 'int' is inferred automatically from nums
@@ -28,7 +28,7 @@ let second: nums[1] => int;
 ```
 
 ## 3. Array Methods
-Tera inherits standard JavaScript-style array methods for manipulation and inspection[cite: 1]:
+Tera inherits standard JavaScript-style array methods for manipulation and inspection:
 
 ```javascript
 nums.push(4);
