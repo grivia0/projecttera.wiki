@@ -4,7 +4,7 @@
 
 ---
 
-## Quick Start, Meow!
+## Quick Start!
 
 Get up and running with **Tera** instantly:
 
