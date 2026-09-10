@@ -27,7 +27,7 @@ let first: nums[0];
 let second: nums[1] => int;
 ```
 
-## 2. Array Properties & Inspection
+## 3. Array Properties & Inspection
 
 Tera provides convenient built-in properties for inspecting arrays and collections:
 
