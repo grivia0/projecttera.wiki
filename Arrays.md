@@ -58,7 +58,7 @@ print(val) // Output: 200
 ### 3. `.join(separator)`
 Joins all elements of an array into a string using the provided separator (defaults to `,`).
 ```javascript
-let arr: ["a", "b", "c"] => arr[string]
+let array: ["a", "b", "c"] => array[string]
 let j: arr.join("-")
 print(j) // Output: a-b-c
 ```
@@ -66,24 +66,24 @@ print(j) // Output: a-b-c
 ### 4. `.rmv(index)`
 Removes and returns the element at the specific index from the array in-place.
 ```javascript
-let arr: [10, 20, 30] => arr[int]
-let removed: arr.rmv(1)
+let array: [10, 20, 30] => arr[int]
+let removed: array.rmv(1)
 print(removed) // Output: 20
 ```
 
 ### 5. `.push(...args)`
 Appends new elements to the end of the array.
 ```javascript
-let arr: [1, 2] => arr[int]
+let array: [1, 2] => arr[int]
 arr.push(3, 4)
-print(arr.asString()) // Output: 1,2,3,4
+print(array.asString()) // Output: 1,2,3,4
 ```
 
 ### 6. `.shift()` / `.rmShift()`
 Removes the first element from an array and returns it.
 ```javascript
-let arr: [10, 20, 30] => arr[int]
-let first: arr.shift()
+let array: [10, 20, 30] => arr[int]
+let first: array.shift()
 print(first) // Output: 10
 ```
 
@@ -108,23 +108,23 @@ print(copied.asString()) // Output: 1,2,3,4
 ### 9. `.flat()`
 Flattens nested arrays.
 ```javascript
-let arr: [[1, 2], [3, 4]] => arr[arr[int]] // (or untyped/inferred)
-let flattened: arr.flat()
+let array: [[1, 2], [3, 4]] => arr[arr[int]] // (or untyped/inferred)
+let flattened: array.flat()
 print(flattened.asString()) // Output: 1,2,3,4
 ```
 
 ### 10. `.slice(start, end)`
 Extracts a section of an array and returns a new array.
 ```javascript
-let arr: [10, 20, 30, 40] => arr[int]
-let sub: arr.slice(1, 3)
+let array: [10, 20, 30, 40] => arr[int]
+let sub: array.slice(1, 3)
 print(sub.asString()) // Output: 20,30
 ```
 
 ### 11. `.splice(start, deleteCount, ...items)`
 Changes the contents of an array by removing or replacing existing elements and/or adding new elements in-place.
 ```javascript
-let arr: [1, 2, 5] => arr[int]
-arr.splice(2, 0, 3, 4) // Insert 3 and 4 at index 2
-print(arr.asString()) // Output: 1,2,3,4,5
+let array: [1, 2, 5] => arr[int]
+array.splice(2, 0, 3, 4) // Insert 3 and 4 at index 2
+print(array.asString()) // Output: 1,2,3,4,5
 ```
