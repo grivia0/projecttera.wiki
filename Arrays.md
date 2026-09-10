@@ -50,8 +50,8 @@ print(s) // Output: 1,2,3
 ### 2. `.at(index)`
 Returns the element at the specified index (supports negative indexing like standard JavaScript `at`).
 ```javascript
-let arr: [100, 200, 300] => arr[int]
-let val: arr.at(1)
+let array: [100, 200, 300] => arr[int]
+let val: array.at(1)
 print(val) // Output: 200
 ```
 
