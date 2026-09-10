@@ -27,7 +27,16 @@ let first: nums[0];
 let second: nums[1] => int;
 ```
 
-## 3. Array Methods
+## 2. Array Properties & Inspection
+
+Tera provides convenient built-in properties for inspecting arrays and collections:
+
+* `x.leng`: Returns the length of the array (equivalent to JS `.length`).
+* `x.first`: Retrieves the first element of the array.
+* `x.last`: Retrieves the last element of the array.
+* `x.isEmpty`: Returns a boolean check (`true` or `false`) indicating whether the array has no elements.
+
+## 4. Array Methods
 Tera inherits standard JavaScript-style array methods for manipulation and inspection:
 
 ### 1. `.leng`
