@@ -146,6 +146,11 @@ let val: nums.get(1);      // Returns 20
 // nums.get(10);           // Throws an out-of-bounds error!
 
 // 2. Finding elements and indices using lambda predicates
-let found: nums.find((n) => n > 25);       // Returns 30
-let index: nums.findIndex((n) => n > 25);  // Returns 2
+let found: nums.find(fn(n: int) => bool {
+    return n > 25;
+});
+
+let index: nums.findIndex(fn(n: int) => bool {
+    return n > 25;
+});
 ```
