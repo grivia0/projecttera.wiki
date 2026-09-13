@@ -75,7 +75,7 @@ print(removed) // Output: 20
 Appends new elements to the end of the array.
 ```javascript
 let array: [1, 2] => arr[int]
-arr.add(3, 4)
+array.add(3, 4)
 print(array.asString()) // Output: 1,2,3,4
 ```
 
