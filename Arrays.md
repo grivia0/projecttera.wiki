@@ -71,11 +71,11 @@ let removed: array.rmv(1)
 print(removed) // Output: 20
 ```
 
-### 5. `.push(...args)`
+### 5. `.add(...args)`
 Appends new elements to the end of the array.
 ```javascript
 let array: [1, 2] => arr[int]
-arr.push(3, 4)
+arr.add(3, 4)
 print(array.asString()) // Output: 1,2,3,4
 ```
 
@@ -128,3 +128,23 @@ let array: [1, 2, 5] => arr[int]
 array.splice(2, 0, 3, 4) // Insert 3 and 4 at index 2
 print(array.asString()) // Output: 1,2,3,4,5
 ```
+### 12. Safe Access & Search Methods
+
+Tera provides advanced methods for safe element retrieval and searching using predicates:
+
+* **`x.get(i)`**: Retrieves the element at index `i`. Unlike standard indexing or `.at()`, this method explicitly throws a runtime error if the index is out of bounds.
+* **`x.find(pred)`**: Evaluates each element against a predicate function and returns the **first matching element**.
+* **`x.findIndex(pred)`**: Evaluates each element against a predicate function and returns the **index of the first matching element**.
+
+#### Code Examples
+
+```javascript
+let nums: [10, 20, 30, 40] => arr[int];
+
+// 1. Safe bounds-checked retrieval
+let val: nums.get(1);      // Returns 20
+// nums.get(10);           // Throws an out-of-bounds error!
+
+// 2. Finding elements and indices using lambda predicates
+let found: nums.find((n) => n > 25);       // Returns 30
+let index: nums.findIndex((n) => n > 25);  // Returns 2
