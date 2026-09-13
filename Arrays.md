@@ -148,3 +148,4 @@ let val: nums.get(1);      // Returns 20
 // 2. Finding elements and indices using lambda predicates
 let found: nums.find((n) => n > 25);       // Returns 30
 let index: nums.findIndex((n) => n > 25);  // Returns 2
+```
