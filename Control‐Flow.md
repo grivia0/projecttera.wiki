@@ -34,11 +34,24 @@ while (x > 0) {
 }
 ```
 
-## 3. Built-in I/O
-Tera utilizes a standalone built-in print statement for outputting information to the console:
+## 3. Built-in I/O (`print` & `input`)
+
+Tera provides standalone built-in functions for handling console input and output streams:
+
+* **`print(...)`**: Outputs values to the console.
+* **`input(prompt)`**: Displays an optional prompt string to the user and captures the input.
+
+### Input Examples
 
 ```javascript
-print("Hello from Tera!");
+// Direct assignment with input capture
+let x: input("add here");
+print(x);
+
+// Re-assigning typed variables with user input
+let name: "Guest" => string;
+name = input("Enter your name here");
+print("Hello, " + name + "!");
 ```
 
 ## 4. Switch Statements (switch)
